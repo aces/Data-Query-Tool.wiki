@@ -2,16 +2,17 @@ Welcome to the LORIS Data-Query-Tool wiki!
 This wiki is under construction. 
 
 Supplemental documentation can be found here on how to install the Data Query Tool for various systems.  
-Please see (https://github.com/aces/Loris|LORIS on GitHub) for more information on the system.
+Please see [LORIS on GitHub](https://github.com/aces/Loris) for more information and [instructions on loading data from LORIS].
 
 For support or questions about this documentation, please contact our Developers mailing list at loris-dev@bic.mni.mcgill.ca
 
-For collaborators with access to our internal couchhost machine:
-* Replicate the DQT on Ubuntu
-
 General installation steps for:
-* Ubuntu 14.04
-* Ubuntu 12.04
-* CentOS installation
+* [Ubuntu 14.04](Ubuntu14-install)
+* [Ubuntu 12.04](Ubuntu12-install)
+* [CentOS 6.5](CentOS-install)
 
-Note that running the Data Dictionary Builder is pre-requisite to loading data via the PHP Import scripts. 
+For collaborators with access to our internal couchhost machine:
+* [Replicate on Ubuntu](Ubuntu-replicate)
+
+
+A User Guide is available within the DQT's Help section, by clicking on Question Mark icon in top menu bar.
