@@ -1,15 +1,17 @@
 Welcome to the LORIS Data-Query-Tool wiki!
-This wiki is under construction. 
 
-Supplemental documentation can be found here on how to install the Data Query Tool for various systems.  
-Please see [LORIS on GitHub](https://github.com/aces/Loris) for more information and [instructions on loading data from LORIS].
+_Under construction._
 
-For support or questions about this documentation, please contact our Developers mailing list at loris-dev@bic.mni.mcgill.ca
+Basic installation instructions are included in the [ReadMe](https://github.com/aces/Data-Query-Tool/blob/master/README.md) for this repo. 
 
-General installation steps coming soon for:
-* Ubuntu 14.04Ubuntu14-install)
-* Ubuntu 12.04](Ubuntu12-install)
+Rough external notes on [installation for various systems here](https://docs.google.com/document/d/1Dyl8L4k5LWJYplWdlXMcNtibouK-ItnOVjF6PPbQ-x4), including:
+* Ubuntu 14.04
+* Ubuntu 12.04
 * CentOS 6.5
-And for collaborators with access to our internal couchhost machine, tor eplicate on Ubuntu
+* Collaborators with access to our internal couchhost machine can replicate it for Ubuntu
+
+Instructions for [loading data from LORIS into the DQT](https://github.com/aces/Loris/wiki/Data-Querying-Tool) are stored in our main LORIS wiki.
+
+For support or questions, please contact our Developers mailing list at [loris-dev@bic.mni.mcgill.ca](http://www.bic.mni.mcgill.ca/mailman/listinfo/loris-dev)
 
 A User Guide is available within the DQT's Help section, by clicking on Question Mark icon in top menu bar.
